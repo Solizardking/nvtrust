@@ -10,8 +10,8 @@ packages = [{include = "ppcie"}]
 [tool.poetry.dependencies]
 python = "^3.9"
 pylint = "3.1.0"
-black = "24.3.0"
-wheel = "0.43.0"
+black = "25.11.0"
+wheel = "0.47.0"
 cryptography = "43.0.1"
 dill = "0.3.8"
 typing_extensions = "4.10.0"
